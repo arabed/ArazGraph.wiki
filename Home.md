@@ -1,5 +1,4 @@
-Welcome to the ArazGraph wiki!
-# ArazGraph
+# Welcome to the ArazGraph wiki!
 ### Author: Ara Bedrossian
 ### Date: April 2016
 
@@ -7,7 +6,7 @@ This is a simple data plotter graph class for JUCE.
 
 I used VisualStudio 2015 to compile the code. But since JUCE is a cross-platform library, you should be able to compile it in any supported environment.
 
-You need only the 'ArazGraph.h' and 'ArazGraph.cpp' files to be able to use the ArazGraph class to plot multiple datasets.
+You need only the '**ArazGraph.h**' and '**ArazGraph.cpp**' files to be able to use the ArazGraph class to plot multiple datasets.
 
 ## example
 There is an example of usage in 'Source/MainComponent.cpp' file.
